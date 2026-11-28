@@ -1,3 +1,17 @@
+#Reflection Questions
+#1. A boolean filter functions to chechk if each row meets and specific conditions utilixzng true and false
+# to see if the row is included or excluded
+
+# 2. df["revenue"] returns a series that is one dimensional and df[["revenue"]] returns a dataframe which is two dimensional. The distinction matters
+# when doing calculations or using operators that use a specific type.
+
+# 3. I would use pandas for this task because it allows me to automate these repetitive data analyzing tasks while also reducing human error as it utilizes large data sets.
+#     Work smarter not harder.
+
+
+
+
+
 # Exercise 1: Pandas DataFrame
 
 import pandas as pd
